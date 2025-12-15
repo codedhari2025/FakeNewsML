@@ -44,14 +44,11 @@ fakenewsML/
 ├── .gitignore
 │
 ├── data/              # Dataset (ignored by git)
-├── notebooks/         # Jupyter notebooks
+|__ model/       
 ├── src/               # Source code
-│   ├── preprocess.py
-│   ├── train.py
-│   └── predict.py
-│
-└── docs/
-    └── architecture.md
+│    |── Train_model.py
+│    |__ app.py
+
 ```
 
 ---

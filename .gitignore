@@ -1,0 +1,33 @@
+# Python
+
+**pycache**/
+*.pyc
+
+# Virtual environment
+
+venv/
+.env/
+
+# Jupyter Notebook
+
+.ipynb_checkpoints/
+
+# Dataset
+
+data/
+
+# Model files
+
+model/
+*.pkl
+*.h5
+*.joblib
+
+# VS Code
+
+.vscode/
+
+# OS files
+
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+# Requirements for Fake News Detection Project
+
+pandas
+numpy
+scikit-learn
+tkinter
+matplotlib
+nltk
